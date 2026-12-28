@@ -19,14 +19,14 @@ Bozuk/tekrar kontrolü, EDA, %70/15/15 katmanlı ayrım, veri artırma, 3 evriş
 ## Sonuçlar (test seti: 599 görüntü)
 | Metrik | Test değeri |
 |---|---|
-| Accuracy | 0,9816 |
-| Precision (Positive) | 0,9932 |
-| Recall (Positive) | 0,9700 |
-| F1-Score (Positive) | 0,9814 |
+| Accuracy | 0,9900 |
+| Precision (Positive) | 0,9900 |
+| Recall (Positive) | 0,9900 |
+| F1-Score (Positive) | 0,9900 |
 
-Karışıklık matrisi: 297 doğru negatif, 291 doğru pozitif, 2 yanlış pozitif, 9 yanlış negatif.
+Karışıklık matrisi: 296 doğru negatif, 297 doğru pozitif, 3 yanlış pozitif, 3 yanlış negatif.
 
-Yorum: Model test görüntülerinin %98,16'sını doğru sınıflandırdı. Hataların çoğu kaçırılan çatlaklardır (9 adet); sağlam yüzeye çatlak deme sayısı ise 2'dir. Yapı denetiminde çatlağı kaçırmak daha riskli olduğundan, karar eşiği 0,5'in altına çekilerek recall artırılabilir; bunun bedeli daha fazla yanlış alarm olabilir. Eşik, test setine göre değil doğrulama setine göre seçilmelidir.
+Yorum: Model test görüntülerinin %99'unu doğru sınıflandırdı. Kaçırılan çatlak ve yanlış alarm sayıları eşittir (3'er adet). Yapı denetiminde çatlağı kaçırmak daha riskli olduğundan, karar eşiği doğrulama setine bakılarak düşürülebilir; bunun bedeli daha fazla yanlış alarm olabilir.
 
 ## Sınırlılık
 Görüntüler 458 yüksek çözünürlüklü fotoğraftan kesilmiştir. Kaynak fotoğraf bilgisi kullanılmadığından, aynı fotoğrafın farklı parçaları hem eğitim hem test setine düşebilir; test sonucu iyimser olabilir.
